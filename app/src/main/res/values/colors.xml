@@ -1,5 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="red">#E0402A</color>
-    <color name="ink">#111214</color>
-    <color name="panel">#1B1C20</color>
+    <color name="ic_bg">#FF16213A</color>
 </resources>
